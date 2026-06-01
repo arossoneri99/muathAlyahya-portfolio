@@ -1,0 +1,561 @@
+{
+  "owner": {
+    "name": "Muath Alyahya",
+    "arabicName": "معاذ اليحيى",
+    "location": "Riyadh, Saudi Arabia",
+    "email": "muath0alyahya@gmail.com",
+    "github": "https://github.com/arossoneri99",
+    "linkedin": "https://www.linkedin.com/in/muath-alyahya-b01250271/",
+    "cvPath": "/Muath-Alyahya-CV.pdf"
+  },
+  "rules": {
+    "scope": "Only answer questions about Muath Alyahya, his professional profile, education, skills, certifications, credential links, projects, experience, challenges, links, CV, and contact information.",
+    "refusal": "I can only answer questions about Muath Alyahya and his professional profile. I cannot answer general or external questions."
+  },
+  "sections": [
+    {
+      "id": "identity",
+      "title": "Profile Summary",
+      "keywords": [
+        "muath",
+        "muath alyahya",
+        "معاذ",
+        "معاذ اليحيى",
+        "who is muath",
+        "about muath",
+        "profile",
+        "summary",
+        "نبذة",
+        "نبذه",
+        "تعريف",
+        "من هو",
+        "مين هو",
+        "عرفني عليه",
+        "تكلم عنه"
+      ],
+      "answer": "Muath Alyahya is a Computer Science graduate based in Riyadh, Saudi Arabia. His professional focus is Cybersecurity, Software Quality Assurance, and Business Analysis. He has a strong foundation in security fundamentals, software testing, requirement analysis, defect tracking, and secure system thinking."
+    },
+    {
+      "id": "education",
+      "title": "Education",
+      "keywords": [
+        "education",
+        "degree",
+        "bachelor",
+        "university",
+        "college",
+        "computer science",
+        "cs",
+        "psau",
+        "what did muath study",
+        "major",
+        "تعليم",
+        "دراسة",
+        "دراسه",
+        "جامعة",
+        "جامعه",
+        "تخصص",
+        "بكالوريوس",
+        "حاسب",
+        "علوم حاسب",
+        "وش تخصصه",
+        "ايش تخصصه",
+        "وين درس"
+      ],
+      "answer": "Muath holds a Bachelor’s degree in Computer Science from PSAU University."
+    },
+    {
+      "id": "skills",
+      "title": "Skills",
+      "keywords": [
+        "skills",
+        "technical skills",
+        "abilities",
+        "what can muath do",
+        "what skills does muath have",
+        "مهارات",
+        "قدرات",
+        "وش يعرف",
+        "ايش يعرف",
+        "وش مهاراته",
+        "ماهي مهاراته",
+        "ما هي مهارات معاذ",
+        "وش يقدر يسوي"
+      ],
+      "answer": "Muath’s core skills include cybersecurity fundamentals, CompTIA Security+ knowledge, security operations basics, threats and vulnerabilities, risk management, network security basics, incident response basics, software quality assurance, requirement analysis, manual testing, test case writing, defect tracking, Cypress test automation, HTML, CSS, JavaScript, phpMyAdmin, and Arduino basics."
+    },
+    {
+      "id": "cybersecurity",
+      "title": "Cybersecurity",
+      "keywords": [
+        "cybersecurity",
+        "cyber security",
+        "security",
+        "soc",
+        "it security",
+        "security operations",
+        "network security",
+        "incident response",
+        "risk management",
+        "threats",
+        "vulnerabilities",
+        "امن سيبراني",
+        "أمن سيبراني",
+        "الامن السيبراني",
+        "الأمن السيبراني",
+        "سوك",
+        "حماية",
+        "حمايه",
+        "المخاطر",
+        "الشبكات",
+        "التهديدات",
+        "الثغرات",
+        "هل يعرف امن",
+        "هل عنده امن سيبراني"
+      ],
+      "answer": "Muath has a foundation in cybersecurity fundamentals, CompTIA Security+ knowledge, security operations basics, threats and vulnerabilities, risk management, network security basics, and incident response basics."
+    },
+    {
+      "id": "sqa",
+      "title": "Software Quality Assurance",
+      "keywords": [
+        "sqa",
+        "qa",
+        "quality assurance",
+        "software quality",
+        "software testing",
+        "testing",
+        "manual testing",
+        "test cases",
+        "defect tracking",
+        "cypress",
+        "automation testing",
+        "جودة",
+        "جوده",
+        "ضمان الجودة",
+        "ضمان الجوده",
+        "اختبار البرمجيات",
+        "اختبارات",
+        "اختبار",
+        "تست",
+        "عيوب",
+        "سايبرس",
+        "هل يعرف اختبار"
+      ],
+      "answer": "Muath’s Software Quality Assurance skills include requirement analysis, manual testing, test case writing, defect tracking, software quality assurance fundamentals, and test automation using Cypress."
+    },
+    {
+      "id": "business-analysis",
+      "title": "Business Analysis",
+      "keywords": [
+        "business analysis",
+        "business analyst",
+        "ba",
+        "requirements",
+        "requirement analysis",
+        "documentation",
+        "workflow",
+        "تحليل الاعمال",
+        "تحليل الأعمال",
+        "محلل اعمال",
+        "محلل أعمال",
+        "المتطلبات",
+        "تحليل المتطلبات",
+        "توثيق",
+        "اجراءات العمل"
+      ],
+      "answer": "Muath has practical exposure to Business Analysis through his internship at National Water Company, including requirement analysis, QA workflows, system understanding, and practical business documentation."
+    },
+    {
+      "id": "certifications",
+      "title": "Certifications",
+      "keywords": [
+        "certifications",
+        "certification",
+        "certificates",
+        "certificate",
+        "security+",
+        "comptia",
+        "istqb",
+        "tuwaiq",
+        "bootcamp",
+        "credential",
+        "credential links",
+        "what certificates does muath have",
+        "what certifications does muath have",
+        "شهادات",
+        "شهاده",
+        "شهادة",
+        "اعتماد",
+        "رابط الشهادة",
+        "روابط الشهادات",
+        "وش شهاداته",
+        "ماهي شهادات معاذ",
+        "ما هي شهادات معاذ",
+        "وش معه شهادات",
+        "معه شهادات",
+        "عنده شهادات",
+        "سكيورتي",
+        "طويق"
+      ],
+      "answer": "Muath has CompTIA Security+, ISTQB Certified Tester – Foundation Level, and Software Testing & Automation Bootcamp from Tuwaiq Academy. His Security+ credential is available at https://www.credly.com/badges/1c5a755a-7eba-46ff-b8b8-e8b10fe4adb3/public_url and his ISTQB credential is available at https://app.skillsclub.com/credential/267621-b62e9057c132be7e7cc0e8b08866190c4df5320fcf80c8e9fa06bcaf39eecb59?locale=en."
+    },
+    {
+      "id": "security-plus",
+      "title": "CompTIA Security+",
+      "keywords": [
+        "security+",
+        "comptia security+",
+        "security plus",
+        "credly",
+        "سكيورتي بلس",
+        "سكيورتي+",
+        "هل عنده security",
+        "هل عنده سكيورتي",
+        "شهادة security",
+        "رابط security",
+        "رابط سكيورتي"
+      ],
+      "answer": "Yes. Muath has CompTIA Security+. The public credential link is https://www.credly.com/badges/1c5a755a-7eba-46ff-b8b8-e8b10fe4adb3/public_url."
+    },
+    {
+      "id": "istqb",
+      "title": "ISTQB",
+      "keywords": [
+        "istqb",
+        "foundation level",
+        "certified tester",
+        "tester foundation",
+        "skillsclub",
+        "اختبار istqb",
+        "شهادة istqb",
+        "هل عنده istqb",
+        "رابط istqb"
+      ],
+      "answer": "Yes. Muath has ISTQB Certified Tester – Foundation Level. The public credential link is https://app.skillsclub.com/credential/267621-b62e9057c132be7e7cc0e8b08866190c4df5320fcf80c8e9fa06bcaf39eecb59?locale=en."
+    },
+    {
+      "id": "tuwaiq",
+      "title": "Tuwaiq Academy",
+      "keywords": [
+        "tuwaiq",
+        "tuwaiq academy",
+        "software testing automation bootcamp",
+        "bootcamp",
+        "طويق",
+        "اكاديمية طويق",
+        "أكاديمية طويق",
+        "معسكر",
+        "معسكر اختبار"
+      ],
+      "answer": "Muath completed the Software Testing & Automation Bootcamp from Tuwaiq Academy in 2025."
+    },
+    {
+      "id": "projects",
+      "title": "Projects",
+      "keywords": [
+        "projects",
+        "project",
+        "portfolio projects",
+        "what projects",
+        "مشاريع",
+        "مشروع",
+        "وش مشاريعه",
+        "ايش مشاريعه",
+        "ماهي مشاريعه",
+        "ما هي مشاريع معاذ",
+        "اعماله",
+        "أعماله"
+      ],
+      "answer": "Muath’s main projects are Oroligo, a movie, anime, and TV series streaming platform, and SMART-VISION, an AR glasses project with a mobile application."
+    },
+    {
+      "id": "oroligo",
+      "title": "Oroligo",
+      "keywords": [
+        "oroligo",
+        "orligo",
+        "movie platform",
+        "anime platform",
+        "streaming platform",
+        "movies",
+        "anime",
+        "tv series",
+        "admin panel",
+        "phpmyadmin",
+        "اورليغو",
+        "اورليجو",
+        "افلام",
+        "أفلام",
+        "انمي",
+        "أنمي",
+        "منصة افلام",
+        "مشروع اورليغو",
+        "مشروع oroligo"
+      ],
+      "answer": "Oroligo is a web platform for discovering movies, anime, and TV series. It includes content information, ratings, recommendations, database management using phpMyAdmin, and an admin panel for content updates and additions. The project repository is available on Muath’s GitHub."
+    },
+    {
+      "id": "smartvision",
+      "title": "SMART-VISION",
+      "keywords": [
+        "smartvision",
+        "smart vision",
+        "smart-vision",
+        "ar glasses",
+        "augmented reality",
+        "arduino",
+        "mobile application",
+        "image processing",
+        "facial recognition",
+        "سمارت فيجن",
+        "سمارت",
+        "نظارة",
+        "نظاره",
+        "واقع معزز",
+        "اردوينو",
+        "تطبيق",
+        "معالجة الصور",
+        "تعرف على الوجه",
+        "مشروع smartvision"
+      ],
+      "answer": "SMART-VISION is an augmented reality glasses project using Arduino and image processing concepts. It supports real-time facial recognition and display concepts, with a mobile application for control and data management."
+    },
+    {
+      "id": "challenges",
+      "title": "Problems Solved",
+      "keywords": [
+        "problems solved",
+        "challenges",
+        "challenge",
+        "issues",
+        "problem",
+        "solutions",
+        "what problems did muath solve",
+        "مشاكل",
+        "مشكله",
+        "مشكلة",
+        "تحديات",
+        "تحدي",
+        "حلول",
+        "وش المشاكل اللي حلها",
+        "ايش المشاكل اللي حلها",
+        "وش واجه",
+        "وش واجهه",
+        "مشكلة واجهته",
+        "مشكلة واجهها"
+      ],
+      "answer": "Muath solved practical issues in both Oroligo and SMART-VISION. In Oroligo, he worked on a controlled user profile update flow with avatar upload and organized database updates. In SMART-VISION, he led the project team through a lens integration issue and discovered that the lens required its internal files to operate correctly."
+    },
+    {
+      "id": "oroligo-challenge",
+      "title": "Oroligo Challenge",
+      "keywords": [
+        "oroligo challenge",
+        "oroligo problem",
+        "oroligo issue",
+        "avatar",
+        "profile update",
+        "user data",
+        "database update",
+        "upload avatar",
+        "مشكلة اورليغو",
+        "تحدي اورليغو",
+        "بيانات المستخدم",
+        "تحديث البيانات",
+        "افتار",
+        "أفتار",
+        "صورة المستخدم",
+        "رفع صورة",
+        "قاعدة البيانات"
+      ],
+      "answer": "In Oroligo, Muath faced a challenge with handling user profile updates and avatar uploads in a clean and reliable way. He researched suitable approaches and implemented a controlled profile update flow that kept user data changes organized and properly reflected in the database."
+    },
+    {
+      "id": "smartvision-challenge",
+      "title": "SMART-VISION Challenge",
+      "keywords": [
+        "smartvision challenge",
+        "smart vision challenge",
+        "smartvision problem",
+        "smart vision problem",
+        "lens issue",
+        "lens problem",
+        "new lens",
+        "internal files",
+        "hardware issue",
+        "مشكلة سمارت",
+        "تحدي سمارت",
+        "مشكلة العدسة",
+        "العدسة",
+        "عدسه",
+        "ملفات داخلية",
+        "الهاردوير",
+        "مشكلة الهاردوير"
+      ],
+      "answer": "In SMART-VISION, Muath led the team through a hardware integration issue after adding a new lens that did not work as expected. He analyzed and tested the lens behavior until he discovered that it required its internal files to operate correctly, then adjusted the implementation approach around that requirement."
+    },
+    {
+      "id": "leadership",
+      "title": "Leadership",
+      "keywords": [
+        "leader",
+        "leadership",
+        "team lead",
+        "project lead",
+        "was muath leader",
+        "قائد",
+        "قيادة",
+        "قايد",
+        "قائد المشروع",
+        "دوره كقائد",
+        "وش دوره بالمشروع"
+      ],
+      "answer": "Muath served as the project lead in SMART-VISION. His role included guiding the team, handling technical issues, analyzing problems, and supporting the project direction until the team reached a workable solution."
+    },
+    {
+      "id": "experience",
+      "title": "Experience",
+      "keywords": [
+        "experience",
+        "work experience",
+        "internship",
+        "business analyst intern",
+        "national water company",
+        "nwc",
+        "summer 2025",
+        "riyadh internship",
+        "خبرة",
+        "خبره",
+        "تدريب",
+        "تدرب",
+        "شركة المياه",
+        "شركه المياه",
+        "المياه الوطنية",
+        "المياه الوطنيه",
+        "محلل اعمال",
+        "محلل أعمال"
+      ],
+      "answer": "Muath worked as a Business Analyst Intern at National Water Company in Riyadh during Summer 2025. The internship involved business analysis and software quality assurance exposure in a real business environment."
+    },
+    {
+      "id": "languages",
+      "title": "Languages",
+      "keywords": [
+        "languages",
+        "language",
+        "arabic",
+        "english",
+        "fluent",
+        "intermediate",
+        "لغات",
+        "لغة",
+        "لغه",
+        "عربي",
+        "انجليزي",
+        "إنجليزي",
+        "مستوى الانجليزي",
+        "يتكلم انجليزي"
+      ],
+      "answer": "Muath is fluent in Arabic and has intermediate English proficiency."
+    },
+    {
+      "id": "contact",
+      "title": "Contact",
+      "keywords": [
+        "contact",
+        "email",
+        "phone",
+        "location",
+        "linkedin",
+        "github",
+        "how to contact",
+        "reach muath",
+        "تواصل",
+        "ايميل",
+        "إيميل",
+        "رقم",
+        "جوال",
+        "لينكد ان",
+        "لنكدن",
+        "قيت هب",
+        "جيت هب",
+        "الرياض",
+        "وين ساكن",
+        "مكانه"
+      ],
+      "answer": "You can contact Muath by email at muath0alyahya@gmail.com. He is based in Riyadh, Saudi Arabia. His GitHub is github.com/arossoneri99 and his LinkedIn profile is linkedin.com/in/muath-alyahya-b01250271."
+    },
+    {
+      "id": "cv",
+      "title": "CV",
+      "keywords": [
+        "cv",
+        "resume",
+        "download cv",
+        "download resume",
+        "سيرة",
+        "سيره",
+        "السي في",
+        "سي في",
+        "تحميل السيرة",
+        "تحميل السي في"
+      ],
+      "answer": "Muath’s CV is available through the Download CV button on the website."
+    },
+    {
+      "id": "roles",
+      "title": "Target Roles",
+      "keywords": [
+        "roles",
+        "jobs",
+        "target jobs",
+        "career",
+        "opportunities",
+        "what jobs",
+        "وظائف",
+        "وظيفة",
+        "فرص",
+        "مجالات",
+        "وش يناسبه",
+        "وش يبحث عنه",
+        "اي وظيفة تناسبه"
+      ],
+      "answer": "Muath is open to entry-level opportunities in Cybersecurity, SOC, IT Security, Software Quality Assurance, and Business Analysis."
+    }
+  ],
+  "examples": [
+    {
+      "question": "What certificates does Muath have?",
+      "sectionId": "certifications"
+    },
+    {
+      "question": "ما هي شهادات معاذ؟",
+      "sectionId": "certifications"
+    },
+    {
+      "question": "Where can I verify Security+?",
+      "sectionId": "security-plus"
+    },
+    {
+      "question": "رابط شهادة ISTQB",
+      "sectionId": "istqb"
+    },
+    {
+      "question": "وش مشاريعه؟",
+      "sectionId": "projects"
+    },
+    {
+      "question": "Tell me about Oroligo",
+      "sectionId": "oroligo"
+    },
+    {
+      "question": "What problems did Muath solve?",
+      "sectionId": "challenges"
+    },
+    {
+      "question": "وش المشاكل اللي واجهها؟",
+      "sectionId": "challenges"
+    }
+  ]
+}

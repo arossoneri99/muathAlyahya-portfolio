@@ -1,0 +1,17 @@
+{
+  "name": "Muath Alyahya Portfolio",
+  "short_name": "Muath",
+  "description": "Computer Science graduate focused on Cybersecurity, Software Quality Assurance, and Business Analysis.",
+  "start_url": "/muathAlyahya-portfolio/",
+  "scope": "/muathAlyahya-portfolio/",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#020617",
+  "icons": [
+    {
+      "src": "/muathAlyahya-portfolio/favicon.svg",
+      "sizes": "128x128",
+      "type": "image/svg+xml"
+    }
+  ]
+}

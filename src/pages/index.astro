@@ -1,0 +1,724 @@
+---
+import "../styles/global.css";
+import PersonalAssistant from "../components/PersonalAssistant.astro";
+
+const currentYear = new Date().getFullYear();
+
+const basePath = import.meta.env.BASE_URL;
+
+const siteUrl = "https://arossoneri99.github.io/muathAlyahya-portfolio";
+const pageTitle = "Muath Alyahya | Cybersecurity & Software Quality Assurance";
+const pageDescription =
+  "Computer Science graduate focused on Cybersecurity, Software Quality Assurance, Business Analysis, secure systems, testing, and reliable software delivery.";
+
+const faviconPath = `${basePath}favicon.svg`;
+const manifestPath = `${basePath}site.webmanifest`;
+const cvPath = `${basePath}Muath-Alyahya-CV.pdf`;
+const ogImageUrl = `${siteUrl}/og-image.svg`;
+
+const email = "muath0alyahya@gmail.com";
+const location = "Riyadh, Saudi Arabia";
+
+const githubUrl = "https://github.com/arossoneri99";
+const linkedinUrl = "https://www.linkedin.com/in/muath-alyahya-b01250271/";
+const orligoUrl = "https://github.com/arossoneri99/My-first-web/tree/main";
+const smartVisionUrl =
+  "https://www.linkedin.com/posts/%D9%8Dsmartvision_smartvision-aeyaeraepaejabraepaedaefaeuaepaehaey-ugcPost-7332706331600056320-Wp0Q?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEJsAzEBva_6OjT7OpOD4lOMLn_VWAO9cNE";
+
+const istqbCredentialUrl =
+  "https://app.skillsclub.com/credential/267621-b62e9057c132be7e7cc0e8b08866190c4df5320fcf80c8e9fa06bcaf39eecb59?locale=en";
+const securityPlusCredentialUrl =
+  "https://www.credly.com/badges/1c5a755a-7eba-46ff-b8b8-e8b10fe4adb3/public_url";
+
+const navItems = [
+  { label: "About", href: "#about" },
+  { label: "Skills", href: "#skills" },
+  { label: "Certifications", href: "#certifications" },
+  { label: "Projects", href: "#projects" },
+  { label: "Problems Solved", href: "#problems" },
+  { label: "Experience", href: "#experience" },
+  { label: "Contact", href: "#contact" },
+];
+
+const focusCards = [
+  {
+    title: "Cybersecurity",
+    text: "Security fundamentals, risk awareness, network security basics, threats, vulnerabilities, and incident response basics.",
+  },
+  {
+    title: "Software Quality Assurance",
+    text: "Requirement analysis, manual testing, test case writing, defect tracking, and test automation using Cypress.",
+  },
+  {
+    title: "Business Analysis",
+    text: "Understanding business needs, analyzing requirements, documenting workflows, and supporting software delivery.",
+  },
+];
+
+const skills = [
+  "Security Fundamentals",
+  "CompTIA Security+ Knowledge",
+  "Security Operations Basics",
+  "Threats & Vulnerabilities",
+  "Risk Management",
+  "Network Security Basics",
+  "Incident Response Basics",
+  "Software Quality Assurance",
+  "Requirement Analysis",
+  "Manual Testing",
+  "Test Case Writing",
+  "Defect Tracking",
+  "Test Automation using Cypress",
+  "HTML",
+  "CSS",
+  "JavaScript",
+  "phpMyAdmin",
+  "Arduino Basics",
+];
+
+const certifications = [
+  {
+    name: "CompTIA Security+",
+    issuer: "CompTIA",
+    category: "Cybersecurity",
+    year: "2025",
+    status: "Certified",
+    credentialUrl: securityPlusCredentialUrl,
+  },
+  {
+    name: "ISTQB® Certified Tester – Foundation Level",
+    issuer: "ISTQB",
+    category: "Software Testing",
+    year: "2025",
+    status: "Certified",
+    credentialUrl: istqbCredentialUrl,
+  },
+  {
+    name: "Software Testing & Automation Bootcamp",
+    issuer: "Tuwaiq Academy",
+    category: "QA Automation",
+    year: "2025",
+    status: "Completed",
+    credentialUrl: "",
+  },
+];
+
+const projects = [
+  {
+    title: "Oroligo",
+    subtitle: "Movie, Anime, and TV Series Streaming Platform",
+    image: `${basePath}images/oroligo.png`,
+    imageAlt: "Oroligo project logo",
+    description:
+      "A web platform for discovering movies, anime, and TV series with content information, ratings, recommendations, admin management, and organized database handling.",
+    stack: ["HTML", "CSS", "JavaScript", "phpMyAdmin"],
+    linkLabel: "View GitHub Repository",
+    linkUrl: orligoUrl,
+    documentation: [
+      "Repository available on GitHub.",
+      "Project includes front-end work, database handling, and admin panel logic.",
+      "Recommended next step: add a stronger README with setup, features, screenshots, and database structure.",
+    ],
+    points: [
+      "Built a front-end interface focused on usability and smooth browsing.",
+      "Managed media content data through phpMyAdmin.",
+      "Created an admin panel for efficient content updates and additions.",
+      "Improved content organization and user experience.",
+    ],
+  },
+  {
+    title: "SMART-VISION",
+    subtitle: "AR Glasses with Mobile Application",
+    image: `${basePath}images/smartvision.png`,
+    imageAlt: "SMART-VISION project logo",
+    description:
+      "An augmented reality glasses project using Arduino and image processing concepts, supported by a mobile application for control and data management.",
+    stack: ["Arduino", "Mobile App", "Image Processing", "AR"],
+    linkLabel: "View LinkedIn Post",
+    linkUrl: smartVisionUrl,
+    documentation: [
+      "Project proof available through LinkedIn post.",
+      "Project highlights hardware integration, troubleshooting, and team leadership.",
+      "Recommended next step: add a short technical case study if source files are not public.",
+    ],
+    points: [
+      "Integrated Arduino hardware for processing and display support.",
+      "Worked with real-time facial recognition and display concepts.",
+      "Designed a mobile app for name entry and functionality control.",
+      "Focused on practical interaction and reliable system behavior.",
+    ],
+  },
+];
+
+const problemsSolved = [
+  {
+    project: "Oroligo",
+    title: "User Profile Updates & Avatar Uploads",
+    challenge:
+      "While building Oroligo, I faced a challenge with handling user profile data updates and avatar uploads in a clean, reliable, and organized way.",
+    solution:
+      "I researched suitable implementation approaches and built a controlled profile update flow that allowed users to update their information and upload avatars while keeping database changes organized and manageable.",
+    learned:
+      "This improved my understanding of user data handling, database updates, file upload workflows, and how small profile features can affect the reliability of a web application.",
+  },
+  {
+    project: "SMART-VISION",
+    title: "Lens Integration Issue",
+    challenge:
+      "During the SMART-VISION project, the team added a new lens, but it did not work as expected during integration.",
+    solution:
+      "As the project lead, I analyzed and tested the lens behavior until I discovered that it only worked through its internal files. Based on that finding, I adjusted the implementation approach around the lens requirements.",
+    learned:
+      "This strengthened my troubleshooting process, hardware analysis, technical decision-making, and leadership during project issues.",
+  },
+];
+
+const personSchema = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: "Muath Alyahya",
+  url: siteUrl,
+  email: `mailto:${email}`,
+  address: {
+    "@type": "PostalAddress",
+    addressLocality: "Riyadh",
+    addressCountry: "Saudi Arabia",
+  },
+  alumniOf: {
+    "@type": "CollegeOrUniversity",
+    name: "PSAU University",
+  },
+  sameAs: [githubUrl, linkedinUrl],
+  jobTitle: "Computer Science Graduate",
+  knowsAbout: [
+    "Cybersecurity",
+    "Software Quality Assurance",
+    "Business Analysis",
+    "Software Testing",
+    "Requirement Analysis",
+    "Cypress",
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "phpMyAdmin",
+    "Arduino",
+  ],
+  hasCredential: [
+    {
+      "@type": "EducationalOccupationalCredential",
+      name: "CompTIA Security+",
+      credentialCategory: "Cybersecurity Certification",
+      recognizedBy: {
+        "@type": "Organization",
+        name: "CompTIA",
+      },
+      url: securityPlusCredentialUrl,
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
+      name: "ISTQB Certified Tester – Foundation Level",
+      credentialCategory: "Software Testing Certification",
+      recognizedBy: {
+        "@type": "Organization",
+        name: "ISTQB",
+      },
+      url: istqbCredentialUrl,
+    },
+  ],
+};
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="generator" content={Astro.generator} />
+
+    <title>{pageTitle}</title>
+    <meta name="description" content={pageDescription} />
+    <meta name="author" content="Muath Alyahya" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href={siteUrl} />
+
+    <meta name="theme-color" content="#020617" />
+    <link rel="icon" type="image/svg+xml" href={faviconPath} />
+    <link rel="manifest" href={manifestPath} />
+
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDescription} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={siteUrl} />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:site_name" content="Muath Alyahya Portfolio" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={pageDescription} />
+    <meta name="twitter:image" content={ogImageUrl} />
+
+    <script type="application/ld+json" set:html={JSON.stringify(personSchema)} />
+  </head>
+
+  <body>
+    <div class="site-grid min-h-screen">
+      <header class="sticky top-0 z-50 border-b border-white/10 bg-slate-950/75 backdrop-blur-xl">
+        <nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 lg:px-8">
+          <a href={basePath} class="flex items-center gap-3">
+            <span class="flex h-11 w-11 items-center justify-center rounded-2xl border border-sky-400/30 bg-sky-400/10 text-sm font-black text-sky-300">
+              MA
+            </span>
+
+            <span>
+              <span class="block text-sm font-black text-white">Muath Alyahya</span>
+              <span class="block text-xs font-medium text-slate-400">Computer Science Graduate</span>
+            </span>
+          </a>
+
+          <div class="hidden items-center gap-6 xl:flex">
+            {navItems.map((item) => (
+              <a href={item.href} class="text-sm font-semibold text-slate-300 transition hover:text-sky-300">
+                {item.label}
+              </a>
+            ))}
+          </div>
+
+          <a
+            href={`mailto:${email}`}
+            class="rounded-full border border-sky-400/30 bg-sky-400/10 px-4 py-2 text-sm font-bold text-sky-200 transition hover:bg-sky-400/20"
+          >
+            Contact
+          </a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="mx-auto grid max-w-7xl items-center gap-12 px-5 py-20 lg:grid-cols-[1.08fr_0.92fr] lg:px-8 lg:py-28">
+          <div class="fade-up">
+            <p class="section-label">Cybersecurity • SQA • Business Analysis</p>
+
+            <h1 class="text-balance mt-5 max-w-5xl text-5xl font-black leading-[1.02] tracking-tight text-white md:text-7xl">
+              Computer Science graduate focused on secure and reliable software.
+            </h1>
+
+            <p class="mt-7 max-w-2xl text-lg leading-8 text-slate-300">
+              Entry-level Cybersecurity and Software Quality Assurance professional with a strong foundation in
+              security fundamentals, software testing, requirement analysis, defect tracking, and secure system thinking.
+            </p>
+
+            <div class="mt-9 flex flex-wrap gap-4">
+              <a
+                href={cvPath}
+                download="Muath-Alyahya-CV.pdf"
+                class="rounded-full bg-sky-400 px-6 py-3 text-sm font-black text-slate-950 transition hover:bg-sky-300"
+              >
+                Download CV
+              </a>
+
+              <a
+                href={linkedinUrl}
+                target="_blank"
+                rel="noreferrer"
+                class="rounded-full border border-white/15 px-6 py-3 text-sm font-black text-white transition hover:border-sky-400/50 hover:text-sky-300"
+              >
+                LinkedIn
+              </a>
+
+              <a
+                href={githubUrl}
+                target="_blank"
+                rel="noreferrer"
+                class="rounded-full border border-white/15 px-6 py-3 text-sm font-black text-white transition hover:border-sky-400/50 hover:text-sky-300"
+              >
+                GitHub
+              </a>
+
+              <a
+                href="#projects"
+                class="rounded-full border border-white/15 px-6 py-3 text-sm font-black text-white transition hover:border-sky-400/50 hover:text-sky-300"
+              >
+                View Projects
+              </a>
+            </div>
+
+            <div class="mt-10 grid max-w-2xl grid-cols-2 gap-4 md:grid-cols-4">
+              <div class="glass rounded-3xl p-4">
+                <p class="text-2xl font-black text-white">CS</p>
+                <p class="mt-1 text-xs font-medium text-slate-400">Bachelor’s Degree</p>
+              </div>
+
+              <div class="glass rounded-3xl p-4">
+                <p class="text-2xl font-black text-white">3</p>
+                <p class="mt-1 text-xs font-medium text-slate-400">Certifications</p>
+              </div>
+
+              <div class="glass rounded-3xl p-4">
+                <p class="text-2xl font-black text-white">2</p>
+                <p class="mt-1 text-xs font-medium text-slate-400">Main Projects</p>
+              </div>
+
+              <div class="glass rounded-3xl p-4">
+                <p class="text-2xl font-black text-white">2025</p>
+                <p class="mt-1 text-xs font-medium text-slate-400">Internship</p>
+              </div>
+            </div>
+          </div>
+
+          <aside class="fade-up-delay glass rounded-[2rem] p-5">
+            <div class="glass-strong rounded-[1.6rem] p-6">
+              <div class="flex items-start justify-between gap-4">
+                <div>
+                  <p class="text-sm font-bold text-sky-300">Profile</p>
+                  <h2 class="mt-2 text-3xl font-black text-white">Muath Alyahya</h2>
+                  <p class="mt-2 max-w-sm text-sm leading-6 text-slate-400">
+                    Entry-Level Cybersecurity Analyst / Software Quality Assurance
+                  </p>
+                </div>
+
+                <span class="rounded-full border border-emerald-400/30 bg-emerald-400/10 px-3 py-1 text-xs font-black text-emerald-200">
+                  Open to Work
+                </span>
+              </div>
+
+              <div class="mt-7 space-y-4">
+                <div class="rounded-2xl border border-white/10 bg-white/[0.035] p-4">
+                  <p class="text-xs font-bold uppercase tracking-[0.18em] text-slate-500">Education</p>
+                  <p class="mt-2 font-bold text-white">Bachelor’s Degree in Computer Science</p>
+                  <p class="mt-1 text-sm text-slate-400">PSAU University</p>
+                </div>
+
+                <div class="rounded-2xl border border-white/10 bg-white/[0.035] p-4">
+                  <p class="text-xs font-bold uppercase tracking-[0.18em] text-slate-500">Location</p>
+                  <p class="mt-2 font-bold text-white">{location}</p>
+                </div>
+
+                <div class="rounded-2xl border border-white/10 bg-white/[0.035] p-4">
+                  <p class="text-xs font-bold uppercase tracking-[0.18em] text-slate-500">Contact</p>
+                  <a href={`mailto:${email}`} class="mt-2 block font-bold text-white transition hover:text-sky-300">
+                    {email}
+                  </a>
+                </div>
+
+                <div class="rounded-2xl border border-white/10 bg-white/[0.035] p-4">
+                  <p class="text-xs font-bold uppercase tracking-[0.18em] text-slate-500">Profiles</p>
+
+                  <div class="mt-3 flex flex-wrap gap-3">
+                    <a
+                      href={linkedinUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                      class="rounded-full bg-sky-400/10 px-3 py-1 text-xs font-black text-sky-200 transition hover:bg-sky-400/20"
+                    >
+                      LinkedIn
+                    </a>
+
+                    <a
+                      href={githubUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                      class="rounded-full bg-sky-400/10 px-3 py-1 text-xs font-black text-sky-200 transition hover:bg-sky-400/20"
+                    >
+                      GitHub
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </aside>
+        </section>
+
+        <section id="about" class="mx-auto max-w-7xl px-5 py-16 lg:px-8">
+          <div class="grid gap-8 lg:grid-cols-[0.75fr_1.25fr]">
+            <div>
+              <p class="section-label">About</p>
+              <h2 class="text-balance mt-4 text-4xl font-black leading-tight text-white">
+                Practical mindset with technical fundamentals.
+              </h2>
+            </div>
+
+            <div class="glass rounded-[2rem] p-7">
+              <p class="text-lg leading-8 text-slate-300">
+                I am a Computer Science graduate with a foundation in cybersecurity, software quality assurance,
+                and business analysis. My experience includes academic projects, QA training, and internship exposure
+                in a real business environment. I focus on understanding requirements, analyzing system behavior,
+                identifying defects, and supporting secure and reliable software delivery.
+              </p>
+
+              <div class="mt-7 grid gap-4 md:grid-cols-3">
+                {focusCards.map((card) => (
+                  <div class="rounded-2xl border border-white/10 bg-white/[0.035] p-5">
+                    <h3 class="font-black text-white">{card.title}</h3>
+                    <p class="mt-3 text-sm leading-6 text-slate-400">{card.text}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="skills" class="mx-auto max-w-7xl px-5 py-16 lg:px-8">
+          <div class="mb-9">
+            <p class="section-label">Skills</p>
+            <h2 class="mt-4 text-4xl font-black text-white">Core skills</h2>
+          </div>
+
+          <div class="glass rounded-[2rem] p-6">
+            <div class="flex flex-wrap gap-3">
+              {skills.map((skill) => (
+                <span class="rounded-full border border-white/10 bg-white/[0.045] px-4 py-2 text-sm font-bold text-slate-200 transition hover:border-sky-400/40 hover:text-sky-200">
+                  {skill}
+                </span>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section id="certifications" class="mx-auto max-w-7xl px-5 py-16 lg:px-8">
+          <div class="mb-9">
+            <p class="section-label">Certifications</p>
+            <h2 class="text-balance mt-4 text-4xl font-black leading-tight text-white">
+              Certifications that support the target roles.
+            </h2>
+            <p class="mt-5 max-w-3xl leading-7 text-slate-400">
+              Security, testing, and automation credentials aligned with cybersecurity and software quality assurance roles.
+            </p>
+          </div>
+
+          <div class="grid gap-4 lg:grid-cols-3">
+            {certifications.map((cert) => (
+              <article class="glass rounded-[2rem] p-6">
+                <div class="flex items-start justify-between gap-4">
+                  <div>
+                    <p class="text-xs font-black uppercase tracking-[0.18em] text-sky-300">{cert.category}</p>
+                    <h3 class="mt-3 text-xl font-black leading-tight text-white">{cert.name}</h3>
+                  </div>
+
+                  <span class="rounded-full border border-sky-400/30 bg-sky-400/10 px-3 py-1 text-xs font-black text-sky-200">
+                    {cert.status}
+                  </span>
+                </div>
+
+                <div class="mt-6 space-y-3 text-sm">
+                  <div class="flex justify-between gap-4 border-t border-white/10 pt-4">
+                    <span class="text-slate-500">Issuer</span>
+                    <span class="font-bold text-slate-200">{cert.issuer}</span>
+                  </div>
+
+                  <div class="flex justify-between gap-4">
+                    <span class="text-slate-500">Year</span>
+                    <span class="font-bold text-slate-200">{cert.year}</span>
+                  </div>
+                </div>
+
+                <div class="mt-6">
+                  {cert.credentialUrl ? (
+                    <a
+                      href={cert.credentialUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                      class="inline-flex rounded-full border border-sky-400/30 bg-sky-400/10 px-4 py-2 text-xs font-black text-sky-200 transition hover:bg-sky-400/20"
+                    >
+                      View Credential
+                    </a>
+                  ) : (
+                    <span class="inline-flex rounded-full border border-white/10 bg-white/[0.035] px-4 py-2 text-xs font-black text-slate-400">
+                      Credential available on request
+                    </span>
+                  )}
+                </div>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        <section id="projects" class="mx-auto max-w-7xl px-5 py-16 lg:px-8">
+          <div class="mb-9">
+            <p class="section-label">Projects</p>
+            <h2 class="mt-4 text-4xl font-black text-white">Selected projects</h2>
+          </div>
+
+          <div class="grid gap-6 lg:grid-cols-2">
+            {projects.map((project) => (
+              <article class="glass overflow-hidden rounded-[2rem]">
+                <div class="flex h-56 items-center justify-center border-b border-white/10 bg-black/30 p-8">
+                  <img
+                    src={project.image}
+                    alt={project.imageAlt}
+                    class="max-h-40 max-w-full object-contain drop-shadow-2xl"
+                    loading="lazy"
+                  />
+                </div>
+
+                <div class="p-7">
+                  <p class="text-sm font-black text-sky-300">{project.subtitle}</p>
+                  <h3 class="mt-3 text-3xl font-black text-white">{project.title}</h3>
+                  <p class="mt-4 leading-7 text-slate-300">{project.description}</p>
+
+                  <div class="mt-5 flex flex-wrap gap-2">
+                    {project.stack.map((item) => (
+                      <span class="rounded-full bg-slate-900/80 px-3 py-1 text-xs font-bold text-slate-300">
+                        {item}
+                      </span>
+                    ))}
+                  </div>
+
+                  <ul class="mt-6 space-y-3">
+                    {project.points.map((point) => (
+                      <li class="flex gap-3 text-sm leading-6 text-slate-300">
+                        <span class="mt-2 h-2 w-2 shrink-0 rounded-full bg-sky-400"></span>
+                        <span>{point}</span>
+                      </li>
+                    ))}
+                  </ul>
+
+                  <div class="mt-7 rounded-2xl border border-white/10 bg-white/[0.035] p-5">
+                    <p class="text-xs font-black uppercase tracking-[0.18em] text-slate-500">Repository / Documentation</p>
+                    <ul class="mt-4 space-y-2">
+                      {project.documentation.map((item) => (
+                        <li class="flex gap-3 text-sm leading-6 text-slate-400">
+                          <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-sky-400"></span>
+                          <span>{item}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+
+                  <div class="mt-7">
+                    <a
+                      href={project.linkUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                      class="inline-flex rounded-full border border-sky-400/30 bg-sky-400/10 px-5 py-2.5 text-sm font-black text-sky-200 transition hover:bg-sky-400/20"
+                    >
+                      {project.linkLabel}
+                    </a>
+                  </div>
+                </div>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        <section id="problems" class="mx-auto max-w-7xl px-5 py-16 lg:px-8">
+          <div class="mb-9">
+            <p class="section-label">Problems I Solved</p>
+            <h2 class="text-balance mt-4 text-4xl font-black leading-tight text-white">
+              Practical challenges handled during project work.
+            </h2>
+            <p class="mt-5 max-w-3xl leading-7 text-slate-400">
+              These examples show how I approached real project issues, researched solutions, analyzed technical behavior, and adjusted implementation decisions.
+            </p>
+          </div>
+
+          <div class="grid gap-6 lg:grid-cols-2">
+            {problemsSolved.map((item) => (
+              <article class="glass rounded-[2rem] p-7">
+                <p class="text-sm font-black text-sky-300">{item.project}</p>
+                <h3 class="mt-3 text-2xl font-black text-white">{item.title}</h3>
+
+                <div class="mt-6 space-y-5">
+                  <div class="rounded-2xl border border-white/10 bg-white/[0.035] p-5">
+                    <p class="text-xs font-black uppercase tracking-[0.18em] text-slate-500">Challenge</p>
+                    <p class="mt-3 text-sm leading-7 text-slate-300">{item.challenge}</p>
+                  </div>
+
+                  <div class="rounded-2xl border border-white/10 bg-white/[0.035] p-5">
+                    <p class="text-xs font-black uppercase tracking-[0.18em] text-slate-500">Solution</p>
+                    <p class="mt-3 text-sm leading-7 text-slate-300">{item.solution}</p>
+                  </div>
+
+                  <div class="rounded-2xl border border-sky-400/20 bg-sky-400/10 p-5">
+                    <p class="text-xs font-black uppercase tracking-[0.18em] text-sky-300">What I Learned</p>
+                    <p class="mt-3 text-sm leading-7 text-slate-200">{item.learned}</p>
+                  </div>
+                </div>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        <section id="experience" class="mx-auto max-w-7xl px-5 py-16 lg:px-8">
+          <div class="glass rounded-[2rem] p-7 lg:p-9">
+            <div class="grid gap-8 lg:grid-cols-[0.8fr_1.2fr]">
+              <div>
+                <p class="section-label">Experience</p>
+                <h2 class="mt-4 text-4xl font-black leading-tight text-white">Business Analyst Intern</h2>
+                <p class="mt-3 text-slate-400">National Water Company • Summer 2025 • Riyadh</p>
+              </div>
+
+              <div>
+                <p class="text-lg leading-8 text-slate-300">
+                  Basic training in business analysis and software quality assurance within a real business environment.
+                  The internship provided exposure to requirement analysis, QA workflows, system understanding,
+                  and practical business documentation.
+                </p>
+
+                <div class="mt-6 grid gap-3 sm:grid-cols-2">
+                  <div class="rounded-2xl border border-white/10 bg-white/[0.035] p-4 text-sm font-bold text-white">
+                    Requirement Analysis
+                  </div>
+                  <div class="rounded-2xl border border-white/10 bg-white/[0.035] p-4 text-sm font-bold text-white">
+                    QA Fundamentals
+                  </div>
+                  <div class="rounded-2xl border border-white/10 bg-white/[0.035] p-4 text-sm font-bold text-white">
+                    Business Environment
+                  </div>
+                  <div class="rounded-2xl border border-white/10 bg-white/[0.035] p-4 text-sm font-bold text-white">
+                    Software Delivery Support
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="contact" class="mx-auto max-w-7xl px-5 py-20 lg:px-8">
+          <div class="rounded-[2rem] border border-sky-400/20 bg-sky-400/10 p-8 text-center shadow-2xl shadow-sky-950/25 lg:p-12">
+            <p class="section-label">Contact</p>
+            <h2 class="mt-4 text-4xl font-black text-white">Open to entry-level opportunities.</h2>
+
+            <p class="mx-auto mt-5 max-w-2xl leading-8 text-slate-300">
+              Interested in Cybersecurity, SOC, IT Security, Software Quality Assurance, and Business Analysis roles.
+            </p>
+
+            <div class="mt-8 flex flex-wrap justify-center gap-4">
+              <a
+                href={`mailto:${email}`}
+                class="rounded-full bg-sky-400 px-6 py-3 text-sm font-black text-slate-950 transition hover:bg-sky-300"
+              >
+                Email Me
+              </a>
+
+              <a
+                href={linkedinUrl}
+                target="_blank"
+                rel="noreferrer"
+                class="rounded-full border border-white/15 px-6 py-3 text-sm font-black text-white transition hover:border-sky-400/50 hover:text-sky-300"
+              >
+                LinkedIn
+              </a>
+
+              <a
+                href={githubUrl}
+                target="_blank"
+                rel="noreferrer"
+                class="rounded-full border border-white/15 px-6 py-3 text-sm font-black text-white transition hover:border-sky-400/50 hover:text-sky-300"
+              >
+                GitHub
+              </a>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="border-t border-white/10 px-5 py-8">
+        <div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 text-sm font-medium text-slate-500 md:flex-row lg:px-8">
+          <p>© {currentYear} Muath Alyahya. All rights reserved.</p>
+          <p>Built with Astro and Tailwind CSS.</p>
+        </div>
+      </footer>
+    </div>
+
+    <PersonalAssistant />
+  </body>
+</html>
